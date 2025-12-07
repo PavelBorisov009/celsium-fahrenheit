@@ -1,0 +1,20 @@
+#include <iostream>
+#include <iomanip> 
+using namespace std;
+
+int main () {
+double celcius ; 
+
+cout << "какая сегодня температура в градусах цельсия ?" << std::endl;
+
+cin >> celcius ;
+
+double fahrenheit = celcius * 9.0/5.0 + 32;
+cout << fixed << setprecision(1);
+    cout << "Температура в Фаренгейтах: " << fahrenheit << " °F" << endl;
+
+    cout << "\nМолодец! Ты только что написал свой второй рабочий код за день!" << endl;
+
+ 
+ return 0; 
+}
